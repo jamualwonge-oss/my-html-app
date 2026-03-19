@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<div style="
+  position:fixed;
+  bottom:0;
+  left:0;
+  width:100%;
+  background:#222;
+  display:flex;
+  justify-content:space-around;
+  padding:10px 0;
+">
+
+  <a href="myapp.html" style="color:white; text-decoration:none;">Home</a>
+  <a href="myapptimer.html" style="color:white; text-decoration:none;">Timer</a>
+  <a href="myappquiz.html" style="color:white; text-decoration:none;">Quiz</a>
+
+</div>
+
+
+<body style="margin-bottom:60px;">
+
+<h2>Simple Maths Quiz</h2>
+
+<form id="quizForm">
+
+  <p>1. 5 + 3 = 
+    <input type="number" id="q1">
+  </p>
+
+  <p>2. 10 - 4 = 
+    <input type="number" id="q2">
+  </p>
+
+  <p>3. 6 × 2 = 
+    <input type="number" id="q3">
+  </p>
+
+  <p>4. 12 ÷ 3 = 
+    <input type="number" id="q4">
+  </p>
+
+  <p>5. 7 + 6 = 
+    <input type="number" id="q5">
+  </p>
+
+  <p>6. 9 - 5 = 
+    <input type="number" id="q6">
+  </p>
+
+  <p>7. 4 × 3 = 
+    <input type="number" id="q7">
+  </p>
+
+  <p>8. 15 ÷ 5 = 
+    <input type="number" id="q8">
+  </p>
+
+  <p>9. 8 + 2 = 
+    <input type="number" id="q9">
+  </p>
+
+  <p>10. 14 - 7 = 
+    <input type="number" id="q10">
+  </p>
+
+  <button type="button" onclick="checkAnswers()">Submit</button>
+
+</form>
+
+<h3 id="result"></h3>
+
+<script>
+function checkAnswers() {
+  let score = 0;
+
+  if (document.getElementById("q1").value == 8) score++;
+  if (document.getElementById("q2").value == 6) score++;
+  if (document.getElementById("q3").value == 12) score++;
+  if (document.getElementById("q4").value == 4) score++;
+  if (document.getElementById("q5").value == 13) score++;
+  if (document.getElementById("q6").value == 4) score++;
+  if (document.getElementById("q7").value == 12) score++;
+  if (document.getElementById("q8").value == 3) score++;
+  if (document.getElementById("q9").value == 10) score++;
+  if (document.getElementById("q10").value == 7) score++;
+
+  document.getElementById("result").innerText = "You scored " + score + "/10";
+}
+</script>
+
+</body>
+</html>
